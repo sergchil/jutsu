@@ -28,7 +28,11 @@ Update mode changes the rest of the flow:
 
 Locate this repo's transcripts before fanning out, in every worktree of the repo, per the corpus rules in the **recall** skill (`{{plugin}}/skills/recall/SKILL.md`) and [the runtime's History]({{plugin}}/skills/poteto-mode/references/runtime.md#history). `git worktree list --porcelain` gives the worktree paths. In T3, `t3_thread_list` plus each thread's `worktreePath` from `t3_thread_read` add the worktrees T3 already removed. Read only those dirs.
 
+<<<<<<< jutsu override
 Survey recent agent conversations within that scope for recurring patterns. Run multiple parallel subagents across slices of history (e.g. last 2-4 weeks, split into 3 slices so each has enough material). Pick each subagent's `effort` for the job, per the Subagents section of the **poteto-mode** skill (`{{plugin}}/skills/poteto-mode/SKILL.md`) and [the runtime's Roles]({{plugin}}/skills/poteto-mode/references/runtime.md#roles). Each slice mining subagent reads transcripts from the dirs the parent lists, looks for the signals below, and returns a short structured list of patterns it saw with evidence pointers. Default signals worth hunting:
+=======
+Survey recent agent conversations within that scope for recurring patterns. Run multiple parallel subagents across slices of history (e.g. last 2-4 weeks, split into 3 slices so each has enough material). Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill. Each slice mining subagent reads transcripts from the workspace-scoped path the parent provides, looks for the signals below, and returns a short structured list of patterns it saw with evidence pointers. Default signals worth hunting:
+>>>>>>> upstream 5c659ccae591
 
 - Response preferences (length, tone, format, "dumb it down" corrections)
 - Delegation habits (subagents, models, specialized workflows, parallelism)

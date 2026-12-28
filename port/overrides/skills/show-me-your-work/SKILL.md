@@ -64,7 +64,11 @@ Correct the log, not the story. The audit never edits or removes a row, even an 
 
 ## Cross-model review of the trail
 
+<<<<<<< jutsu override
 Before handing back, spawn a subagent on a different model family from the one that did the work (another `Agent` alias, such as `fable` when `opus` did the work, at `effort: "high"` or above). When `jutsu-models.md` names a non-Claude T3 target, use it instead, through `delegate_task` per [the runtime's Subagents]({{plugin}}/skills/poteto-mode/references/runtime.md#subagents). Self-review is not a substitute. Give it the log path and this run's thread id or transcript path. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky.
+=======
+Before handing back, spawn a subagent on another vendor's model than the one that did the work. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.
+>>>>>>> upstream 5c659ccae591
 
 - Decisions logged with weak or absent evidence.
 - Verification steps skipped or claimed without proof in the transcript.
